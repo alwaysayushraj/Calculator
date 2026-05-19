@@ -31,3 +31,6 @@ The glowing, moving border is achieved using layered pseudo-elements and CSS `@k
        50%  { background-position: 100% 50%; }
        100% { background-position: 0% 50%; }
    }
+
+## 📸 Screenshot
+<img width="1366" height="768" alt="Preview" src="https://github.com/user-attachments/assets/1c32bbd8-2762-46da-8a98-40b1fdb994dd" />
